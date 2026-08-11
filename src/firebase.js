@@ -3,13 +3,12 @@ import { getAuth, setPersistence, browserLocalPersistence } from 'firebase/auth'
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAIIUXphVw6a569z0KJouIf6MLiDlg_V-o",
-  authDomain: "mediqueue-ab905.firebaseapp.com",
-  projectId: "mediqueue-ab905",
-  storageBucket: "mediqueue-ab905.firebasestorage.app",
-  messagingSenderId: "197782427091",
-  appId: "1:197782427091:web:3512f6a17b83442e3d0b26",
-  measurementId: "G-FQ9FGELW87"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 
